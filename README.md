@@ -13,7 +13,8 @@ Este repositorio contiene un conjunto de agentes de inteligencia artificial cons
 - `/agents`: Contiene los diferentes agentes basados en modelos LLM.
 - `/models`: Incluye la configuración y scripts para cargar y ajustar los diferentes modelos de lenguaje.
 - `/examples`: Ejemplos prácticos de casos de uso que demuestran la interacción entre los agentes y servicios externos.
-- `/utils`: Funciones auxiliares para manejar el procesamiento de lenguaje, la gestión de diálogos, y la integración con APIs externas.
+- `/utils`: Funciones auxiliares para manejar el procesamiento de lenguaje, la gestión de diálogos y la integración con APIs externas.
+- `/notebooks`: Cuadernos utilizados para experimentación y demostraciones rápidas.
 
 ## Requisitos:
 - Python 3.x
@@ -23,7 +24,7 @@ Este repositorio contiene un conjunto de agentes de inteligencia artificial cons
 ## Instrucciones de Uso:
 1. Clona el repositorio: `git clone https://github.com/tuusuario/agentes-IA-LLM.git`
 2. Instala las dependencias: `pip install -r requirements.txt`
-3. Ejecuta uno de los ejemplos en `/examples` para ver un agente en acción.
+3. Revisa los cuadernos en `/notebooks` o ejecuta alguno de los ejemplos en `/examples` para ver un agente en acción.
 4. Personaliza el agente según el dominio y tareas específicas de tu aplicación.
 
 Este repositorio está en constante evolución con nuevos modelos y funcionalidades, por lo que se recomienda estar atento a futuras actualizaciones.
