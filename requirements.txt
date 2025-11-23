@@ -1,0 +1,41 @@
+# Core LLM frameworks
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.1.0
+langchain-experimental>=0.1.0
+langgraph>=0.1.0
+langchain-google-genai==2.1.0
+
+# Vector stores and embeddings
+chromadb>=0.4.0
+pinecone-client>=3.0.0
+langchain-pinecone>=0.1.0
+
+# LLM providers
+openai>=1.0.0
+
+# Tools and utilities
+tavily-python>=0.3.0
+serpapi==0.1.5
+google-search-results==2.4.2
+duckduckgo-search>=4.0.0
+wikipedia>=1.4.0
+
+# Routing and semantic search
+semantic-router>=0.1.0
+
+# Utilities
+tiktoken>=0.5.0
+python-dotenv>=1.0.0
+pprintpp>=0.4.0
+tokenizers>=0.15.0
+
+# Development tools (optional)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=7.0.0
+
+# Testing (optional)
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
